@@ -1,0 +1,1 @@
+Reads DNS zone cookie jar settings from a TOML file, flags expired entries to TSV stdout, and exits cleanly on empty input.
