@@ -1,0 +1,10 @@
+.cache/
+*.bak
+*.tmp
+__pycache__/
+*.swp
+coverage/
+.direnv/
+out/
+node_modules/
+dist/
